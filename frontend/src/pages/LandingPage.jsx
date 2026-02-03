@@ -44,7 +44,7 @@ const LandingPage = () => {
                         </p>
                         <div className="hero-buttons">
                             <Link to="/register" className="btn btn-primary btn-large">
-                                Start Free Trial
+                                Get Started Now
                             </Link>
                             <Link to="/login" className="btn btn-outline btn-large">
                                 Sign In
